@@ -1,4 +1,6 @@
 import streamlit as st
+import pandas as pd
+import streamlit as st
 
 # 1. Load the trained model
 mlr_model = joblib.load("car_price_model.pkl")
