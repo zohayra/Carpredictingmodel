@@ -37,7 +37,7 @@ if st.button("Predict Price", type="primary"):
     }])
 
     try:
-        prediction = model.predict(input_df)[0]
+        prediction = mlr_model.predict(input_df)[0]
         st.success(f"Estimated Price: PKR {prediction:,.0f}")
     except Exception as e:
         st.error(f"Prediction failed: {e}")
